@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 3</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 20px;
+            background-color: white;
+        }
+
+        /* Question 1 */
+
+        .container {
+            width: 80%;
+            min-height: 80vh;
+            margin: auto;
+            background-color: lightgray;
+            padding: 20px;
+        }
+
+        .profile {
+            width: 25rem;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        p {
+            font-size: 1em;
+        }
+
+        .profile img {
+            width: 30%;
+        }
+
+        button {
+            padding: 0.8em 1.5em;
+            background-color: blue;
+            color: white;
+            border: none;
+        }
+
+        /* Question 2 Flexbox */
+
+        .flex-container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 20px;
+        }
+
+        .header {
+            background-color: #dceaff;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .middle {
+            display: flex;
+            gap: 10px;
+        }
+
+        .sidebar {
+            background-color: #f9dfe3;
+            width: 25%;
+            padding: 50px 10px;
+            text-align: center;
+        }
+
+        .content {
+            width: 75%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content1 {
+            background-color: #dff3e5;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .content2 {
+            background-color: #fff0d5;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .footer {
+            background-color: #e9ddfa;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Question 3 CSS Grid */
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            margin: 20px;
+            padding: 10px;
+            border: 1px solid lightgray;
+        }
+
+        .grid-title {
+            grid-column: 1 / 4;
+        }
+
+        .grid-header {
+            grid-column: 1 / 4;
+            background-color: #dceaff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-sidebar {
+            background-color: #f9dfe3;
+            padding: 50px 10px;
+            text-align: center;
+        }
+
+        .main-content {
+            grid-column: 2 / 4;
+            background-color: #dff3e5;
+            padding: 50px 10px;
+            text-align: center;
+        }
+
+        .box1 {
+            background-color: #fff0d5;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .box2 {
+            background-color: #e9ddfa;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .box3 {
+            background-color: #d8f2ef;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .grid-footer {
+            grid-column: 1 / 4;
+            background-color: #e5e5e5;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Question 1 -->
+
+    <h1>Question 1 - Profile Dashboard</h1>
+
+    <div class="container">
+
+        <div class="profile">
+
+            <img src="https://placehold.co/150x150"
+            alt="Profile Image">
+
+            <h2>Rohan Tomar</h2>
+
+            <p>
+                I am a B.Tech CSE Data Science student.
+                I like learning HTML, CSS and Python.
+                I want to become a software developer.
+            </p>
+
+            <button>View Profile</button>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Question 2 -->
+
+    <h1>Question 2 - Flexbox Layout</h1>
+
+    <div class="flex-container">
+
+        <div class="header">
+            Header
+        </div>
+
+        <div class="middle">
+
+            <div class="sidebar">
+                Sidebar
+            </div>
+
+            <div class="content">
+
+                <div class="content1">
+                    Content 1
+                </div>
+
+                <div class="content2">
+                    Content 2
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">
+            Footer
+        </div>
+
+    </div>
+
+    <hr>
+
+    <!-- Question 3 -->
+
+    <h1>Question 3 - CSS Grid Layout</h1>
+
+    <div class="grid-container">
+
+        <div class="grid-title">
+            Grid Layout
+        </div>
+
+        <div class="grid-header">
+            Header
+        </div>
+
+        <div class="grid-sidebar">
+            Sidebar
+        </div>
+
+        <div class="main-content">
+            Main Content
+        </div>
+
+        <div class="box1">
+            Box 1
+        </div>
+
+        <div class="box2">
+            Box 2
+        </div>
+
+        <div class="box3">
+            Box 3
+        </div>
+
+        <div class="grid-footer">
+            Footer
+        </div>
+
+    </div>
+
+</body>
+</html>
